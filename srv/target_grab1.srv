@@ -1,0 +1,4 @@
+string class_name   # 目标物体的类别名称（如 "coke", "bottle"）
+geometry_msgs/Pose pose  # 可选：机械臂的目标位姿（如果需覆盖TF计算的位置）
+---
+bool success        # 抓取是否成功
